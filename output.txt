@@ -1,0 +1,114 @@
+Simulation # 1
+--------------
+Input:
+      1 CPU, 1 process, quantum size = 10
+      PID 1, prio = 1, submit = 0, totCPU = 20, CPU = 5, I/O = 50
+
+Schedule Output:
+      PID 1 completed execution at 170, turnaround time = 170
+      Average CPU idle time = 150 (88%)
+      Average process turnaround time = 170
+
+Simulation # 2
+--------------
+Input:
+      1 CPU, 2 processes, quantum size = 4
+      PID 1, prio = 1, submit = 0, totCPU = 20, CPU = 5, I/O = 50
+      PID 2, prio = 1, submit = 0, totCPU = 20, CPU = 5, I/O = 50
+
+Schedule Output:
+      PID 1 completed execution at 186, turnaround time = 186
+      PID 2 completed execution at 187, turnaround time = 187
+      Average CPU idle time = 147 (79%)
+      Average process turnaround time = 186
+
+Simulation # 3
+--------------
+Input:
+      1 CPU, 1 process, quantum size = 10
+      PID 1, prio = 1, submit = 0, totCPU = 20, CPU = 5, I/O = 50
+
+Schedule Output:
+      PID 1 completed execution at 170, turnaround time = 170
+      Average CPU idle time = 150 (88%)
+      Average process turnaround time = 170
+
+Simulation # 4
+--------------
+Input:
+      1 CPU, 2 processes, quantum size = 4
+      PID 1, prio = 1, submit = 0, totCPU = 20, CPU = 5, I/O = 50
+      PID 2, prio = 1, submit = 0, totCPU = 20, CPU = 5, I/O = 50
+
+Schedule Output:
+      PID 1 completed execution at 186, turnaround time = 186
+      PID 2 completed execution at 187, turnaround time = 187
+      Average CPU idle time = 147 (79%)
+      Average process turnaround time = 186
+
+Simulation # 5
+--------------
+Input:
+      2 CPUs, 2 processes, quantum size = 10
+      PID 1, prio = 1, submit = 0, totCPU = 20, CPU = 5, I/O = 50
+      PID 2, prio = 1, submit = 0, totCPU = 20, CPU = 5, I/O = 50
+
+Schedule Output:
+      PID 1 completed execution at 170, turnaround time = 170
+      PID 2 completed execution at 170, turnaround time = 170
+      Average CPU idle time = 150 (88%)
+      Average process turnaround time = 170
+
+Simulation # 6
+--------------
+Input:
+      1 CPU, 2 processes, quantum size = 10
+      PID 1, prio = 1, submit = 0, totCPU = 20, CPU = 5, I/O = 5
+      PID 2, prio = 1, submit = 0, totCPU = 20, CPU = 5, I/O = 5
+
+Schedule Output:
+      PID 1 completed execution at 35, turnaround time = 35
+      PID 2 completed execution at 40, turnaround time = 40
+      Average CPU idle time = 0 (0%)
+      Average process turnaround time = 37
+
+Simulation # 7
+--------------
+Input:
+      1 CPU, 2 processes, quantum size = 10
+      PID 1, prio = 1, submit = 0, totCPU = 25, CPU = 5, I/O = 5
+      PID 2, prio = 1, submit = 0, totCPU = 20, CPU = 5, I/O = 5
+
+Schedule Output:
+      PID 1 completed execution at 45, turnaround time = 45
+      PID 2 completed execution at 40, turnaround time = 40
+      Average CPU idle time = 0 (0%)
+      Average process turnaround time = 42
+
+Simulation # 8
+--------------
+Input:
+      1 CPU, 3 processes, quantum size = 10
+      PID 1, prio = 2, submit = 0, totCPU = 35, CPU = 10, I/O = 50
+      PID 2, prio = 1, submit = 3, totCPU = 50, CPU = 5, I/O = 100
+      PID 3, prio = 3, submit = 8, totCPU = 200, CPU = 10, I/O = 40
+
+Schedule Output:
+      PID 1 completed execution at 195, turnaround time = 195
+      PID 2 completed execution at 980, turnaround time = 977
+      PID 3 completed execution at 968, turnaround time = 960
+      Average CPU idle time = 695 (71%)
+      Average process turnaround time = 710
+
+Simulation # 9
+--------------
+Input:
+      1 CPU, 2 processes, quantum size = 10
+      PID 1, prio = 1, submit = 0, totCPU = 10, CPU = 5, I/O = 10
+      PID 2, prio = 2, submit = 3, totCPU = 10, CPU = 5, I/O = 10
+
+Schedule Output:
+      PID 1 completed execution at 28, turnaround time = 28
+      PID 2 completed execution at 23, turnaround time = 20
+      Average CPU idle time = 8 (29%)
+      Average process turnaround time = 24
